@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="d">
+            <input type="text" id="display" style="color:aliceblue; font-size: 40px;" disabled>
+        </div>
+        <div class="calc" >
+    <div class="one">
+    <button onclick="AppendToDisplay('7')">7</button>
+    <button onclick="AppendToDisplay('8')">8</button>
+    <button onclick="AppendToDisplay('9')">9</button>
+    <button onclick="clearResult()" style="background-color:rgb(89, 111, 184); color:white;">DEL</button>
+    </div>
+    <div class="one">
+    <button onclick="AppendToDisplay('4')">4</button>
+    <button onclick="AppendToDisplay('5')">5</button>
+    <button onclick="AppendToDisplay('6')">6</button>
+    <button onclick="appendToResult('+')">+</button>
+    </div>
+    <div class="one">
+    <button onclick="AppendToDisplay('1')">1</button>
+    <button onclick="AppendToDisplay('2')">2</button>
+    <button onclick="AppendToDisplay('3')">3</button>
+    <button onclick="appendToResult('-')">-</button>
+
+    </div>
+    <div class="one">
+    <button onclick="appendToResult('.')">.</button>
+    <button onclick="AppendToDisplay('0')">0</button>
+     <button onclick="appendToResult('/')">/</button>
+      <button onclick="appendToResult('*')">*</button>
+    </div>
+    <div class="ones">
+        <button onclick="reset('Reset')" style="background-color: rgb(89, 111, 184);  color:white;">RESET</button>
+            <button onclick="calculateResult('=')" style="background-color: rgb(189, 41, 41);  color:white;">=</button>
+        </div>
+    </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
